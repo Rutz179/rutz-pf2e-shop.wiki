@@ -1,0 +1,23 @@
+**English**
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Shop window](Shop-Window)
+- [Shops list](Shops-List)
+- [Shop editor](Shop-Editor)
+- [Templates & wealth](Templates-and-Wealth)
+- [Durability](Durability)
+- [Settings](Settings)
+- [FAQ](FAQ)
+- [Macros & API](Macros-and-API)
+
+**한국어**
+- [안내](한국어-안내)
+- [시작하기](시작하기)
+- [상점 화면](상점-화면)
+- [상점 목록](상점-목록)
+- [상점 편집](상점-편집)
+- [템플릿과 풍요도](템플릿과-풍요도)
+- [내구도](내구도)
+- [설정](설정)
+- [자주 묻는 질문](자주-묻는-질문)
+- [매크로와 API](매크로와-API)
